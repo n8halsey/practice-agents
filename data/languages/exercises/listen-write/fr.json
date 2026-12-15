@@ -1,0 +1,69 @@
+{
+  "language": "fr",
+  "levels": {
+    "A2": [
+      {
+        "id": "fr-lw-a2-001",
+        "prompt": "Comment tu t'appelles et d'où tu viens ?",
+        "translation": "What is your name and where are you from?",
+        "answers": [
+          "Je m'appelle Julie et je suis de Lyon.",
+          "Je suis Thomas, je viens de Bordeaux."
+        ],
+        "focus": "introductions with être and s'appeler"
+      },
+      {
+        "id": "fr-lw-a2-002",
+        "prompt": "Qu'est-ce que tu as fait ce week-end ?",
+        "translation": "What did you do over the weekend?",
+        "answers": [
+          "Samedi, je suis allé au marché et dimanche je me suis reposé à la maison.",
+          "J'ai rendu visite à ma famille et nous avons mangé ensemble."
+        ],
+        "focus": "passé composé with avoir and être"
+      },
+      {
+        "id": "fr-lw-a2-003",
+        "prompt": "Qu'est-ce que tu veux prendre au petit-déjeuner ?",
+        "translation": "What do you want to have for breakfast?",
+        "answers": [
+          "Je voudrais une tartine avec du beurre et un café au lait, s'il vous plaît.",
+          "Je prends un croissant et un jus d'orange."
+        ],
+        "focus": "food vocabulary and polite requests with vouloir"
+      }
+    ],
+    "B1": [
+      {
+        "id": "fr-lw-b1-001",
+        "prompt": "Raconte-moi un voyage dont tu te souviens bien. Où es-tu allé et qu'est-ce que tu as fait ?",
+        "translation": "Tell me about a trip you remember well. Where did you go and what did you do?",
+        "answers": [
+          "Il y a deux ans, je suis allé en Bretagne avec des amis. On a visité les falaises, on a mangé des crêpes et on se promenait le long du port tous les soirs.",
+          "Le meilleur voyage, c'était à la montagne avec ma famille. Nous marchions tous les matins et le soir, nous dînions dans un petit restaurant."
+        ],
+        "focus": "passé composé and imparfait together in a narrative"
+      },
+      {
+        "id": "fr-lw-b1-002",
+        "prompt": "Qu'est-ce que tu ferais si tu gagnais au loto ?",
+        "translation": "What would you do if you won the lottery?",
+        "answers": [
+          "Si je gagnais au loto, j'achèterais une maison pour mes parents et je voyagerais partout dans le monde.",
+          "Je quitterais mon travail et j'ouvrirais une petite boulangerie."
+        ],
+        "focus": "conditional and imperfect in si clauses"
+      },
+      {
+        "id": "fr-lw-b1-003",
+        "prompt": "J'espère que tu pourras venir à la réunion demain. Qu'en penses-tu ?",
+        "translation": "I hope you can come to the meeting tomorrow. What do you think about it?",
+        "answers": [
+          "Bien sûr, je ferai de mon mieux pour arriver à l'heure.",
+          "Je pense que oui, mais je te confirme ce soir."
+        ],
+        "focus": "espérer que with the future and penser que"
+      }
+    ]
+  }
+}

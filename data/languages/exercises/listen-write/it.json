@@ -1,0 +1,69 @@
+{
+  "language": "it",
+  "levels": {
+    "A2": [
+      {
+        "id": "it-lw-a2-001",
+        "prompt": "Come ti chiami e di dove sei?",
+        "translation": "What is your name and where are you from?",
+        "answers": [
+          "Mi chiamo Giulia e sono di Milano.",
+          "Sono Marco e vengo da Napoli."
+        ],
+        "focus": "introductions with essere and venire"
+      },
+      {
+        "id": "it-lw-a2-002",
+        "prompt": "Che cosa hai fatto nel fine settimana?",
+        "translation": "What did you do over the weekend?",
+        "answers": [
+          "Sabato sono andato al mercato e domenica ho riposato a casa.",
+          "Ho visto la mia famiglia e abbiamo mangiato insieme."
+        ],
+        "focus": "passato prossimo with avere and essere"
+      },
+      {
+        "id": "it-lw-a2-003",
+        "prompt": "Che cosa vuoi per colazione?",
+        "translation": "What do you want for breakfast?",
+        "answers": [
+          "Vorrei un cappuccino e una brioche, per favore.",
+          "Preferisco un caffè e una fetta di pane con la marmellata."
+        ],
+        "focus": "food vocabulary and polite requests with vorrei"
+      }
+    ],
+    "B1": [
+      {
+        "id": "it-lw-b1-001",
+        "prompt": "Raccontami di un viaggio che ricordi bene. Dove sei andato e che cosa hai fatto?",
+        "translation": "Tell me about a trip you remember well. Where did you go and what did you do?",
+        "answers": [
+          "Due anni fa sono andato in Puglia con gli amici. Abbiamo visitato i trulli, mangiato molto pesce e passeggiato per il centro ogni sera.",
+          "Il viaggio più bello è stato in Sicilia con la mia famiglia. Di mattina nuotavamo e la sera cenavamo con prodotti locali."
+        ],
+        "focus": "passato prossimo and imperfetto together in a narrative"
+      },
+      {
+        "id": "it-lw-b1-002",
+        "prompt": "Che cosa faresti se vincessi alla lotteria?",
+        "translation": "What would you do if you won the lottery?",
+        "answers": [
+          "Se vincessi alla lotteria, comprerei una casa per i miei genitori e girerei il mondo.",
+          "Lascerei il lavoro e aprirei un piccolo ristorante."
+        ],
+        "focus": "conditional and imperfect subjunctive in se clauses"
+      },
+      {
+        "id": "it-lw-b1-003",
+        "prompt": "Spero che tu possa venire alla riunione domani. Che ne pensi?",
+        "translation": "I hope you can come to the meeting tomorrow. What do you think?",
+        "answers": [
+          "Certo, farò il possibile per arrivare in tempo.",
+          "Penso di sì, ma ti confermo stasera."
+        ],
+        "focus": "subjunctive after sperare che"
+      }
+    ]
+  }
+}

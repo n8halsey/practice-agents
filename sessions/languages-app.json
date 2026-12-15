@@ -1,0 +1,364 @@
+{
+  "app": "languages",
+  "title": "Ordering tacos in Spanish at a taco stand, with an explanation on request and feedback at the end",
+  "recordedOn": "2026-12-11",
+  "source": "captured session",
+  "summary": "I practice a Spanish conversation with a taquero at a taco stand, at the A2 level, and the pre-written script and the matching of my lines run as plain code at no cost. When I ask what a phrase means a model explains it, when I say something the script cannot answer a cheap model improvises one line, and at the end a model gives feedback on my own words. Three steps call a model and the rest run as plain code.",
+  "currency": "USD",
+  "steps": [
+    {
+      "id": "s1",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The taquero opens the scene with the first line of the pre-written script, played by plain code at no cost.",
+      "content": {
+        "text": "¡Buenas noches! ¿Qué les damos?",
+        "translation": "Good evening! What can we get you?"
+      },
+      "model": null
+    },
+    {
+      "id": "s2",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish with a real slip, tres taco instead of tres tacos, and the browser still matched my line to the ordering branch by keywords, with no model call.",
+      "content": {
+        "text": "Quiero tres taco, por favor.",
+        "translation": "I would like three taco, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s3",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The script answered with the line that branch points to, played by plain code at no cost.",
+      "content": {
+        "text": "¿De cuál le pongo? Tenemos pastor, suadero, bistec y chorizo.",
+        "translation": "Which one should I make? We have pastor, suadero, steak, and chorizo."
+      },
+      "model": null
+    },
+    {
+      "id": "s4",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I named the taco and the browser matched my line to its branch of the script by plain code, with no model call.",
+      "content": {
+        "text": "De pastor, por favor.",
+        "translation": "The pastor one, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s5",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The taquero went on with the next line of the script, chosen by the matched branch at no cost.",
+      "content": {
+        "text": "¿Los quiere con todo, o cómo los prefiere?",
+        "translation": "Would you like them with everything, or how do you prefer them?"
+      },
+      "model": null
+    },
+    {
+      "id": "s6",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I tapped the taquero's line and typed a question in English, which the app sends to the explainer instead of the script.",
+      "content": {
+        "text": "What does \"con todo\" mean at a taco stand, and why does he say \"los\" instead of \"lo\"?"
+      },
+      "model": null
+    },
+    {
+      "id": "s7",
+      "kind": "model",
+      "actor": "Lesson",
+      "label": "One model call explained the phrase and the pronoun, grounded in the line I tapped and in a blank beginner profile, and it priced the call from real token counts.",
+      "content": {
+        "text": "At a taco stand, \"con todo\" means \"with everything,\" and it refers to the full set of toppings the taquero puts on as standard. For tacos al pastor that usually means chopped onion, cilantro, and often a slice of pineapple, plus salsa if you want it. When he asks \"¿Los quiere con todo?\", he is really asking, \"Do you want them loaded up the usual way?\" You can answer \"Sí, con todo,\" or tweak it: \"Con todo, pero sin cebolla\" (with everything, but no onion), or \"Sin piña, por favor.\"\n\nNow to your \"los.\" The word is a direct object pronoun, and it stands in for whatever is being ordered, matching it in gender and number. Here the thing being ordered is \"los tacos,\" which is masculine and plural, so the pronoun is \"los.\" If you had ordered a single taco, he would say \"¿Lo quiere con todo?\" Had you ordered quesadillas, which are feminine and plural, he would say \"¿Las quiere con todo?\" So \"lo\" versus \"los\" isn't about politeness or style, it simply tracks how many tacos are on the table.\n\nYou may also notice that he says \"quiere\" rather than \"quieres.\" That is the formal \"usted\" form, which is very common when a vendor addresses a customer, so it fits the situation.\n\nThe second half, \"¿o cómo los prefiere?\", is a friendly way of saying \"or how do you prefer them?\" It leaves the door open for you to describe exactly what you want, which is your cue to say something like \"Solo con cilantro y cebolla.\""
+      },
+      "model": {
+        "tier": "standard",
+        "inputTokens": 542,
+        "outputTokens": 501,
+        "costUsd": 0.00609
+      },
+      "trace": {
+        "tier": "standard",
+        "steps": [
+          {
+            "kind": "answer",
+            "label": "The model wrote the explanation of the phrase.",
+            "ms": 4811,
+            "given": "The taquero's line I tapped, the phrase I selected, the lines around it, a blank beginner profile and my question.",
+            "said": "At a taco stand, \"con todo\" means \"with everything,\" and it refers to the full set of toppings the taquero puts on as standard. …",
+            "model": {
+              "inputTokens": 542,
+              "outputTokens": 501,
+              "costUsd": 0.00609
+            }
+          }
+        ],
+        "totals": {
+          "ms": 4811,
+          "modelCalls": 1,
+          "toolCalls": 0,
+          "inputTokens": 542,
+          "outputTokens": 501,
+          "costUsd": 0.00609
+        },
+        "limits": [
+          "This call could write at most 2,000 tokens."
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish and the browser matched my line to a branch of the script by keywords and example similarity, with no model call.",
+      "content": {
+        "text": "Con todo, por favor.",
+        "translation": "With everything, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s9",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The script moved to the next node and the taquero spoke its pre-written line at no cost.",
+      "content": {
+        "text": "¿Para llevar, o aquí en la mesa?",
+        "translation": "To take away, or here at the table?"
+      },
+      "model": null
+    },
+    {
+      "id": "s10",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish and the browser matched my line to a branch of the script by keywords and example similarity, with no model call.",
+      "content": {
+        "text": "Aquí en la mesa, por favor.",
+        "translation": "Here at the table, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s11",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The script answered with the line that branch points to, played by plain code at no cost.",
+      "content": {
+        "text": "Listo, ya lo anoto. ¿Algo más para la mesa?",
+        "translation": "Done, I'll write it down. Anything else for the table?"
+      },
+      "model": null
+    },
+    {
+      "id": "s12",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I asked for something the script has no branch for, so the matcher found no match and the engine chose its scripted redirect.",
+      "content": {
+        "text": "¿Tienen tacos de pollo?",
+        "translation": "Do you have chicken tacos?"
+      },
+      "model": null
+    },
+    {
+      "id": "s13",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The taquero used the node's scripted redirect line, which the engine plays once per node and which costs nothing.",
+      "content": {
+        "text": "¿Algo más? ¿Salsa, algo de tomar, o la cuenta?",
+        "translation": "Anything else? Salsa, something to drink, or the bill?"
+      },
+      "model": null
+    },
+    {
+      "id": "s14",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I asked for something the script still has no branch for, so the engine passed my line to the off-script route.",
+      "content": {
+        "text": "¿Y tienen algo sin carne?",
+        "translation": "And do you have anything without meat?"
+      },
+      "model": null
+    },
+    {
+      "id": "s15",
+      "kind": "model",
+      "actor": "Taquero",
+      "label": "One cheap model call improvised an in-character line that answers me and steers back to the order, and it priced the call from real token counts.",
+      "content": {
+        "text": "Sí, tenemos tacos de rajas con queso y de nopal. ¿Cuál quiere?",
+        "translation": "Yes, we have rajas tacos with cheese and nopal tacos. Which one would you like?"
+      },
+      "model": {
+        "tier": "cheapest",
+        "inputTokens": 839,
+        "outputTokens": 356,
+        "costUsd": 0.00021
+      },
+      "trace": {
+        "tier": "cheapest",
+        "steps": [
+          {
+            "kind": "answer",
+            "label": "The model wrote the taquero's line, in character, steering back to the order.",
+            "ms": 2662,
+            "given": "The taquero's role and style, the scene's goal and level, the line the taquero had just spoken, my off-script line and the last few turns.",
+            "said": "Sí, tenemos tacos de rajas con queso y de nopal. ¿Cuál quiere?",
+            "model": {
+              "inputTokens": 839,
+              "outputTokens": 356,
+              "costUsd": 0.00021
+            }
+          }
+        ],
+        "totals": {
+          "ms": 2662,
+          "modelCalls": 1,
+          "toolCalls": 0,
+          "inputTokens": 839,
+          "outputTokens": 356,
+          "costUsd": 0.00021
+        },
+        "limits": [
+          "This call could write at most 1,500 tokens."
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish and the browser matched my line to a branch of the script by keywords and example similarity, with no model call.",
+      "content": {
+        "text": "Uno de rajas con queso, por favor. Y la cuenta, por favor.",
+        "translation": "One with rajas and cheese, please. And the bill, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s17",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The taquero went on with the next line of the script, chosen by the matched branch at no cost.",
+      "content": {
+        "text": "Son ciento veinte pesos. ¿Va a pagar en efectivo o con tarjeta?",
+        "translation": "It is one hundred twenty pesos. Will you pay in cash or by card?"
+      },
+      "model": null
+    },
+    {
+      "id": "s18",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish and the browser matched my line to a branch of the script by keywords and example similarity, with no model call.",
+      "content": {
+        "text": "Con tarjeta, por favor.",
+        "translation": "By card, please."
+      },
+      "model": null
+    },
+    {
+      "id": "s19",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The script moved to the next node and the taquero spoke its pre-written line at no cost.",
+      "content": {
+        "text": "¡Listo! ¿Le ofrezco algo más antes de irse?",
+        "translation": "Done! Can I offer you anything else before you go?"
+      },
+      "model": null
+    },
+    {
+      "id": "s20",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I answered in Spanish and the browser matched my line to a branch of the script by keywords and example similarity, with no model call.",
+      "content": {
+        "text": "No, gracias, todo estuvo delicioso.",
+        "translation": "No, thank you, everything was delicious."
+      },
+      "model": null
+    },
+    {
+      "id": "s21",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "The script answered with the line that branch points to, played by plain code at no cost.",
+      "content": {
+        "text": "¡Qué bueno que le gustó! ¿Vuelve otro día?",
+        "translation": "I'm glad you liked it! Are you coming back another day?"
+      },
+      "model": null
+    },
+    {
+      "id": "s22",
+      "kind": "code",
+      "actor": "Taquero",
+      "label": "I ended the conversation with the end button, and the engine played the script's closing line in plain code.",
+      "content": {
+        "text": "¡Qué le vaya muy bien! Gracias por su visita, aquí lo esperamos.",
+        "translation": "Have a very good day! Thanks for coming, we will be waiting for you here."
+      },
+      "model": null
+    },
+    {
+      "id": "s23",
+      "kind": "model",
+      "actor": "Lesson",
+      "label": "When the conversation ended, one model call graded my lines against the scene's target phrases and gave feedback with corrections.",
+      "content": {
+        "text": "What went well: You handled a full taco-stand order from start to finish: the order, the filling, 'con todo', eating in, paying by card, and a polite goodbye. Every question the server asked got a clear, fitting answer. You used 'quiero' with a noun and added 'por favor' almost every time, which is exactly the polite-request pattern this scene was practicing. Asking '¿Y tienen algo sin carne?' and then ordering 'Uno de rajas con queso' was a great move. You found a new option and acted on it, which is real conversation, not just reciting lines. Instead of \"Quiero tres taco, por favor.\", a more natural version is \"Quiero tres tacos, por favor.\". After a number like 'tres', the noun needs a plural -s, so it becomes 'tacos'. Instead of \"Quiero tres taco, por favor.\", a more natural version is \"Quiero tres tacos de pastor, por favor.\". In your first line you can name the filling right away, as in the target phrase 'Quiero dos tacos de pastor'. Then the server doesn't need to ask which kind you want. Instead of \"Uno de rajas con queso, por favor. Y la cuenta, por favor.\", a more natural version is \"Uno de rajas con queso, por favor. ¿Me cobra, por favor?\". '¿Me cobra, por favor?' is a natural way to ask to pay, and it was one of this scene's target phrases. 'La cuenta, por favor' is also correct, but it's good to practice the phrase the scene focused on. Next time: In your next practice, try using 'me da' for a request, such as '¿Me da salsa verde?' or '¿Me da un agua de horchata?', since you didn't use it this time."
+      },
+      "model": {
+        "tier": "standard",
+        "inputTokens": 1433,
+        "outputTokens": 594,
+        "costUsd": 0.00739
+      },
+      "trace": {
+        "tier": "standard",
+        "steps": [
+          {
+            "kind": "answer",
+            "label": "The model wrote the feedback on my lines.",
+            "ms": 5391,
+            "given": "The whole conversation, the scene's target phrases, the level and the grading guidance for this kind of conversation.",
+            "said": "What went well: You handled a full taco-stand order from start to finish: the order, the filling, 'con todo', eating in, paying by card, and a polite goodbye. …",
+            "model": {
+              "inputTokens": 1433,
+              "outputTokens": 594,
+              "costUsd": 0.00739
+            }
+          }
+        ],
+        "totals": {
+          "ms": 5391,
+          "modelCalls": 1,
+          "toolCalls": 0,
+          "inputTokens": 1433,
+          "outputTokens": 594,
+          "costUsd": 0.00739
+        },
+        "limits": [
+          "This call could write at most 1,500 tokens."
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "steps": 23,
+    "modelCalls": 3,
+    "costUsd": 0.01369
+  }
+}

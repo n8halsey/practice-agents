@@ -1,0 +1,17 @@
+{
+  "_about": "For each model, the request value that turns extended thinking off, so hidden reasoning does not spend a reply's token ceiling. Keyed by model id without a date suffix. A model with no row is sent no thinking parameter.",
+  "thinking_off": {
+    "claude-sonnet-5-5": {
+      "type": "between_tools"
+    },
+    "claude-sonnet-5": {
+      "type": "disabled"
+    },
+    "claude-haiku-4-5": {
+      "type": "disabled"
+    },
+    "claude-haiku-5-5": {
+      "type": "disabled"
+    }
+  }
+}

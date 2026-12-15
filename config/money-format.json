@@ -1,0 +1,38 @@
+{
+  "_about": "How every cost is drawn. To change how costs read, change \"active\" to another presentation below, or edit a presentation's values; no code changes. Every amount in the recorded sessions, the traces and the code is a number of US dollars, never of cents.",
+  "active": "usd-fraction",
+  "locale": "en-US",
+  "currency": "USD",
+  "currencySymbol": "$",
+  "presentations": {
+    "usd-fraction": {
+      "_about": "A fraction of a dollar as dollars: under one dollar, three significant digits with trailing zeros dropped ($0.00609, $0.0137); one dollar or more, to the cent ($3.00).",
+      "underOneDollar": {
+        "significantDigits": 3
+      },
+      "oneDollarOrMore": {
+        "decimals": 2
+      },
+      "thousands": {
+        "divisor": 1000,
+        "suffix": "k"
+      }
+    },
+    "cents": {
+      "_about": "Under one dollar, in cents to a thousandth of a cent (1.369 cents, 1 cent, 0 cents); one dollar or more, to the cent ($3.00).",
+      "underOneDollar": {
+        "unit": "cents",
+        "unitSingular": "cent",
+        "unitsPerDollar": 100,
+        "maxDecimals": 3
+      },
+      "oneDollarOrMore": {
+        "decimals": 2
+      },
+      "thousands": {
+        "divisor": 1000,
+        "suffix": "k"
+      }
+    }
+  }
+}

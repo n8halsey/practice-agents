@@ -1,0 +1,260 @@
+{
+  "app": "chess",
+  "title": "Solving a fork puzzle with the chess mentor after a first wrong move",
+  "recordedOn": "2026-12-11",
+  "source": "captured session",
+  "summary": "A fork puzzle comes up for review because the training plan had marked it missed the day before. I try a tempting wrong move, ask the mentor why it fails, then play the two correct moves, and the plan updates my puzzle rating and schedules the next review. Two steps run the mentor, which can check the board with its tools before it answers, and the rest run as plain code.",
+  "currency": "USD",
+  "steps": [
+    {
+      "id": "s1",
+      "kind": "code",
+      "actor": "Board",
+      "label": "The board shows a puzzle the training plan had due for review today, with Black to move and the fork theme tagged, and no model is called.",
+      "content": {
+        "text": "Black to move. Puzzle rated 1558, theme fork.",
+        "position": {
+          "fen": "rn1qkbnr/1b1p1ppp/p7/4N3/2B1P3/8/PPP2PPP/RNBQK2R b - - 0 1",
+          "orientation": "b",
+          "lastMove": null,
+          "label": "the puzzle position"
+        }
+      },
+      "model": null
+    },
+    {
+      "id": "s2",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I tried the pawn move d6 to chase the knight away, and the puzzle check compared it with the stored solution and rejected it.",
+      "content": {
+        "text": "Move tried: d6. The puzzle check says this is not the move.",
+        "position": {
+          "fen": "rn1qkbnr/1b3ppp/p2p4/4N3/2B1P3/8/PPP2PPP/RNBQK2R w - - 0 1",
+          "orientation": "b",
+          "lastMove": {
+            "from": "d7",
+            "to": "d6"
+          },
+          "label": "the position after the move d6, which the puzzle check rejects"
+        }
+      },
+      "model": null
+    },
+    {
+      "id": "s3",
+      "kind": "model",
+      "actor": "Mentor",
+      "label": "I asked the mentor why my pawn move d6 fails, and it checked the board, answering after a capped loop of 2 model calls and 3 board tool steps from the position and what the app knows about my training.",
+      "content": {
+        "text": "The tool shows that d6 is a legal move and does attack the knight, so your instinct to kick it is natural. What it doesn't do is take the knight's options away. It leaves your opponent free to move, and the material count after d6 shows white two points ahead. That is the key detail: white is already up material in this position, so you are the one who needs something sharper than a quiet pawn move.\n\nThe question to ask is what your opponent's knight is doing on e5 besides sitting there. Is it protected? Does anything of yours currently attack it, and does anything of yours attack another piece along the same lines? d6 gives the knight a nudge but gives up the chance to hit two things at once, and this puzzle is tagged fork for a reason.\n\nLook at your queen and at white's king, which is still on e1. What checks do you have available? Then see what else lies on the line or diagonal of that check. Tell me which checking moves you find and what each would hit, and we can work out together which one earns material back.",
+        "position": {
+          "fen": "rn1qkbnr/1b1p1ppp/p7/4N3/2B1P3/8/PPP2PPP/RNBQK2R b - - 0 1",
+          "orientation": "b",
+          "lastMove": null,
+          "label": "the puzzle position again, with the rejected move taken back"
+        }
+      },
+      "model": {
+        "tier": "standard",
+        "inputTokens": 4407,
+        "outputTokens": 468,
+        "costUsd": 0.01082
+      },
+      "trace": {
+        "tier": "standard",
+        "steps": [
+          {
+            "kind": "code",
+            "ms": 26,
+            "label": "Plain code saw the puzzle is not yet solved or revealed, so the solution stays hidden."
+          },
+          {
+            "kind": "code",
+            "ms": 0,
+            "label": "Plain code set up the board from the position in front of me."
+          },
+          {
+            "kind": "model",
+            "label": "The model read the position and chose to check whether a move is legal, compare a move with the solution and play out a line.",
+            "ms": 2082,
+            "given": "The position, what is in front of me, what the app knows about my training, the board tools and the conversation so far.",
+            "model": {
+              "inputTokens": 2007,
+              "outputTokens": 160,
+              "costUsd": 0.00657
+            },
+            "said": "Let me check what actually happens after that move."
+          },
+          {
+            "kind": "tool",
+            "label": "Checked whether a move is legal.",
+            "tool": "Check a move is legal",
+            "input": "d6, the pawn from d7 to d6",
+            "output": "Legal: d6, the pawn from d7 to d6.",
+            "ms": 0
+          },
+          {
+            "kind": "tool",
+            "label": "Compared a move with the solution.",
+            "tool": "Compare with the solution",
+            "input": "d6, the pawn from d7 to d6",
+            "output": "d6 does not match the solution's next move.",
+            "ms": 0
+          },
+          {
+            "kind": "tool",
+            "label": "Played out a line from the current position.",
+            "tool": "Play out a line",
+            "input": "d6",
+            "output": "After 1 move, the position is rn1qkbnr/1b3ppp/p2p4/4N3/2B1P3/8/PPP2PPP/RNBQK2R w KQkq - 0 9. White is to move. Captures: none. Material: White is ahead by 2. Attacked and undefended: White's knight on e5.",
+            "ms": 0
+          },
+          {
+            "kind": "answer",
+            "ms": 4275,
+            "given": "Everything the previous call had, plus what the tools reported.",
+            "model": {
+              "inputTokens": 2400,
+              "outputTokens": 308,
+              "costUsd": 0.00425
+            },
+            "label": "The model wrote the reply."
+          }
+        ],
+        "totals": {
+          "ms": 6384,
+          "modelCalls": 2,
+          "toolCalls": 3,
+          "inputTokens": 4407,
+          "outputTokens": 468,
+          "costUsd": 0.01082
+        },
+        "limits": [
+          "Each reply may use at most 4 model calls, the last one with the tools switched off.",
+          "A line played out on the board is at most 6 moves long.",
+          "Each model call may write at most 2,000 tokens."
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I played my queen to a5 with check, the puzzle check accepted it against the stored solution, and the board played the stored reply for White.",
+      "content": {
+        "text": "Move played: Qa5+. Accepted. The board answers Nbd2.",
+        "position": {
+          "fen": "rn2kbnr/1b1p1ppp/p7/q3N3/2B1P3/8/PPPN1PPP/R1BQK2R b - - 0 1",
+          "orientation": "b",
+          "lastMove": {
+            "from": "b1",
+            "to": "d2"
+          },
+          "label": "the position after Qa5 with check and the reply Nbd2"
+        }
+      },
+      "model": null
+    },
+    {
+      "id": "s5",
+      "kind": "code",
+      "actor": "Me",
+      "label": "I took the knight with my queen, the puzzle check accepted the last move, and the puzzle counted as solved.",
+      "content": {
+        "text": "Move played: Qxe5. Accepted. Puzzle solved.",
+        "position": {
+          "fen": "rn2kbnr/1b1p1ppp/p7/4q3/2B1P3/8/PPPN1PPP/R1BQK2R w - - 0 1",
+          "orientation": "b",
+          "lastMove": {
+            "from": "a5",
+            "to": "e5"
+          },
+          "label": "the final position after the queen takes the knight"
+        }
+      },
+      "model": null
+    },
+    {
+      "id": "s6",
+      "kind": "code",
+      "actor": "Training plan",
+      "label": "The training plan ran the app's rating rule and its spaced repetition rule on the result, so my puzzle rating moved from 1500 to 1513 and the puzzle, which I had missed the day before, comes back in 3 days on 2026-12-14, all in plain code.",
+      "content": {
+        "text": "Puzzle rating 1500 to 1513 (+13). Next review due 2026-12-14, in 3 days.",
+        "position": {
+          "fen": "rn2kbnr/1b1p1ppp/p7/4q3/2B1P3/8/PPPN1PPP/R1BQK2R w - - 0 1",
+          "orientation": "b",
+          "lastMove": null,
+          "label": "the solved position"
+        }
+      },
+      "model": null
+    },
+    {
+      "id": "s7",
+      "kind": "model",
+      "actor": "Mentor",
+      "label": "I asked the mentor for the idea behind the first move so I can spot it in my own games, and it answered with the earlier exchange in view, in one model call of its capped loop, with no board check needed.",
+      "content": {
+        "text": "The first move in the solution is Qa5+, and the idea is a check that also lines up a second target. From a5 your queen gives check along the diagonal to the king on e1, and the same queen also eyes the knight on e5 along the fifth rank. White's knight is not protected by a pawn or a piece, so once the check is on, white has to deal with the king and the knight is left hanging.\n\nThe solution has white answering with Nd2, blocking the check, and then Qxe5 simply takes the knight. That is the fork: one move, two targets, a king in check and a loose piece, and your opponent can only address one of them. Blocking with the knight was natural, but it does nothing for the piece on e5.\n\nFor spotting it in your own games, there are three things to run through when your opponent's king is still in the middle and has not castled:\n\n1. Which of your opponent's pieces are undefended or only loosely defended? Here the knight on e5 had no protection.\n2. Can any check of yours land on a square that also attacks one of those loose pieces? Queen checks are the usual culprits, because the queen covers files, ranks and diagonals all at once.\n3. Does the check leave your queen safe on its new square? Always glance at that before you commit.\n\nSince fork is the theme you have been shakiest on, a handy habit is to list your opponent's loose pieces first, then look for a forcing move that touches one of them. Starting from the loose piece rather than from the check makes these patterns much easier to see.",
+        "position": {
+          "fen": "rn2kbnr/1b1p1ppp/p7/4q3/2B1P3/8/PPPN1PPP/R1BQK2R w - - 0 1",
+          "orientation": "b",
+          "lastMove": null,
+          "label": "the solved position"
+        }
+      },
+      "model": {
+        "tier": "standard",
+        "inputTokens": 2241,
+        "outputTokens": 468,
+        "costUsd": 0.01006
+      },
+      "trace": {
+        "tier": "standard",
+        "steps": [
+          {
+            "kind": "code",
+            "ms": 0,
+            "label": "Plain code saw the puzzle is solved or revealed, so the solution is released."
+          },
+          {
+            "kind": "code",
+            "ms": 0,
+            "label": "Plain code set up the board from the position in front of me."
+          },
+          {
+            "kind": "answer",
+            "ms": 5434,
+            "given": "The position, what is in front of me, what the app knows about my training, the board tools and the conversation so far.",
+            "model": {
+              "inputTokens": 2241,
+              "outputTokens": 468,
+              "costUsd": 0.01006
+            },
+            "label": "The model wrote the reply."
+          }
+        ],
+        "totals": {
+          "ms": 5436,
+          "modelCalls": 1,
+          "toolCalls": 0,
+          "inputTokens": 2241,
+          "outputTokens": 468,
+          "costUsd": 0.01006
+        },
+        "limits": [
+          "Each reply may use at most 4 model calls, the last one with the tools switched off.",
+          "A line played out on the board is at most 6 moves long.",
+          "Each model call may write at most 2,000 tokens."
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "steps": 7,
+    "modelCalls": 3,
+    "costUsd": 0.02088
+  }
+}

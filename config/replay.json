@@ -1,0 +1,61 @@
+{
+  "_about": "The recorded positions leave out the castling rights and the move counters, so the replay rebuilds the puzzle from the recording as follows. The piece placement and the side to move are copied from the first recorded step. The castling rights and the move counters are copied from the position text of the recorded play-out step, which shows them: after one Black move the position ends in KQkq - 0 9, so the position before it carried KQkq, no en passant square, a halfmove clock of 0 and move number 8 with Black to move. The solution is the recorded line: the learner's queen move, the recorded reply and the recorded queen capture. The tool calls are the moves the recorded tool steps show as their input.",
+  "chess": {
+    "fen": "rn1qkbnr/1b1p1ppp/p7/4N3/2B1P3/8/PPP2PPP/RNBQK2R b KQkq - 0 8",
+    "solution": [
+      "d8a5",
+      "b1d2",
+      "a5e5"
+    ],
+    "learnerText": "d6",
+    "tools": {
+      "Check a move is legal": {
+        "name": "check_move",
+        "args": {
+          "move": "d6"
+        }
+      },
+      "Compare with the solution": {
+        "name": "compare_with_solution",
+        "args": {
+          "move": "d6"
+        }
+      },
+      "Play out a line": {
+        "name": "play_line",
+        "args": {
+          "moves": [
+            "d6"
+          ]
+        }
+      }
+    },
+    "positions": [
+      {
+        "step": "s4",
+        "after": [
+          "d8a5",
+          "b1d2"
+        ],
+        "what": "The board after Qa5 and the reply Nbd2 (step s4)"
+      },
+      {
+        "step": "s5",
+        "after": [
+          "d8a5",
+          "b1d2",
+          "a5e5"
+        ],
+        "what": "The final board after Qxe5 (step s5)"
+      }
+    ],
+    "notRecomputed": {
+      "s2": "it shows the result of the puzzle check on the move d6, which runs in the app and not in this repository, so only its board tools are recomputed (step s3)",
+      "s3": "its two model calls need the model, so only the three board tool steps inside it are recomputed",
+      "s4": "the puzzle check that accepted the move runs in the app, so only the board after the move and the reply is recomputed",
+      "s5": "the puzzle check that accepted the move runs in the app, so only the final board is recomputed",
+      "s6": "the training plan's rating and review rules are not part of this repository",
+      "s7": "its model call needs the model"
+    }
+  }
+}

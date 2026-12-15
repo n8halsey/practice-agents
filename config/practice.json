@@ -1,0 +1,87 @@
+{
+  "transcriptTtlHours": 24,
+  "budget": {
+    "dailyUsd": 3.0,
+    "monthlyUsd": 30.0
+  },
+  "limits": {
+    "maxMessageChars": 1000,
+    "maxMoves": 400,
+    "charsPerToken": 2,
+    "promptOverheadChars": 4000,
+    "messageOverheadTokens": 50,
+    "providerTimeoutSeconds": 14,
+    "providerTimeoutMarginSeconds": 4,
+    "providerTimeoutCapSeconds": 20,
+    "turnLockSeconds": 45
+  },
+  "apps": {
+    "languages": {
+      "enabled": true,
+      "tier": "cheapest",
+      "languages": [
+        "es",
+        "fr",
+        "it"
+      ],
+      "blocksPerPersonPerDay": 2,
+      "maxExercisesPerBlock": 5,
+      "kinds": [
+        "warmup",
+        "core",
+        "listen-choose",
+        "match-words",
+        "read-translate",
+        "listen-translate",
+        "listen-write"
+      ],
+      "gradedKinds": [
+        "listen-write"
+      ],
+      "translateAnswerModes": [
+        "select"
+      ],
+      "whenBudgetSpent": "ungraded",
+      "siteSessionsPerDay": 60,
+      "maxOutputTokens": 600
+    },
+    "chess": {
+      "enabled": true,
+      "tier": "standard",
+      "exercisesPerPersonPerDay": 5,
+      "questionsPerPersonPerDay": 5,
+      "siteSessionsPerDay": 60,
+      "maxOutputTokens": 400,
+      "maxModelCallsPerTurn": 4,
+      "maxLineMoves": 6,
+      "maxTurnSeconds": 24,
+      "solutionRequestsNeeded": 2,
+      "solutionRequestPattern": "\\b(solution|the answer|give up|reveal|spoil|show me the (move|line|answer)|(tell|give|show) me the (best |right |winning )?(move|line|answer)|what('?s| is) the (best |right |winning |correct )?(move|line|answer)|just tell me|i give up)\\b",
+      "themeWords": {
+        "fork": "a fork",
+        "pin": "a pin",
+        "skewer": "a skewer",
+        "mateIn2": "a mate in two"
+      },
+      "sideWords": {
+        "w": "White",
+        "b": "Black"
+      },
+      "maxToolsPerCall": 3,
+      "maxSaidChars": 200,
+      "maxPromptMoves": 20,
+      "minCallSeconds": 4,
+      "maxObservationChars": 400,
+      "maxShownInputChars": 40,
+      "toolResultOverheadTokens": 50,
+      "pieceValues": {
+        "pawn": 1,
+        "knight": 3,
+        "bishop": 3,
+        "rook": 5,
+        "queen": 9,
+        "king": 0
+      }
+    }
+  }
+}

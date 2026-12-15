@@ -1,0 +1,30 @@
+{
+  "grade": {
+    "tone": "Friendly and specific, in plain English.",
+    "sharedRules": [
+      "Write the feedback in English and quote the learner's words in the language they are practicing.",
+      "Correct only real mistakes. When the answer is right, say so and give no corrections."
+    ],
+    "maxWentWell": 3,
+    "kinds": {
+      "listen-write": {
+        "label": "listen and write",
+        "lookFor": [
+          "Whether the written sentence matches the expected one."
+        ],
+        "ignore": [
+          "Capitalization and end punctuation."
+        ],
+        "maxCorrections": 3,
+        "scored": true,
+        "scoreScale": "100 means the sentence matches word for word, and a lower score means more of it was missed."
+      }
+    },
+    "limits": {
+      "promptMaxChars": 600,
+      "expectedMaxItems": 6,
+      "expectedItemMaxChars": 400,
+      "learnerTextMaxChars": 1200
+    }
+  }
+}

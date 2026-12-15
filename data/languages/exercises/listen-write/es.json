@@ -1,0 +1,69 @@
+{
+  "language": "es",
+  "levels": {
+    "A2": [
+      {
+        "id": "es-lw-a2-001",
+        "prompt": "¿Cómo te llamas y de dónde eres?",
+        "translation": "What is your name and where are you from?",
+        "answers": [
+          "Me llamo Ana y soy de Guadalajara.",
+          "Soy Luis y vengo de Monterrey."
+        ],
+        "focus": "introductions with ser"
+      },
+      {
+        "id": "es-lw-a2-002",
+        "prompt": "¿Qué hiciste el fin de semana?",
+        "translation": "What did you do over the weekend?",
+        "answers": [
+          "El sábado fui al mercado y el domingo descansé en casa.",
+          "Visité a mi familia y comimos juntos."
+        ],
+        "focus": "preterite of regular and common irregular verbs"
+      },
+      {
+        "id": "es-lw-a2-003",
+        "prompt": "¿Qué quieres desayunar?",
+        "translation": "What do you want for breakfast?",
+        "answers": [
+          "Quiero unos huevos con frijoles y un café, por favor.",
+          "Me gustaría desayunar fruta y pan tostado."
+        ],
+        "focus": "food vocabulary and polite requests"
+      }
+    ],
+    "B1": [
+      {
+        "id": "es-lw-b1-001",
+        "prompt": "Cuéntame sobre un viaje que recuerdes bien. ¿Adónde fuiste y qué hiciste?",
+        "translation": "Tell me about a trip you remember well. Where did you go and what did you do?",
+        "answers": [
+          "Hace dos años fui a Oaxaca con mis amigos. Visitamos las ruinas, probamos el mole y caminamos por el centro todas las tardes.",
+          "El mejor viaje fue a la playa con mi familia. Nadábamos por las mañanas y por las noches cenábamos mariscos."
+        ],
+        "focus": "preterite and imperfect together in a narrative"
+      },
+      {
+        "id": "es-lw-b1-002",
+        "prompt": "¿Qué harías si te ganaras la lotería?",
+        "translation": "What would you do if you won the lottery?",
+        "answers": [
+          "Si me ganara la lotería, compraría una casa para mis papás y viajaría por el mundo.",
+          "Dejaría mi trabajo y abriría un restaurante pequeño."
+        ],
+        "focus": "conditional and imperfect subjunctive in si clauses"
+      },
+      {
+        "id": "es-lw-b1-003",
+        "prompt": "Espero que puedas venir a la reunión mañana. ¿Cómo lo ves?",
+        "translation": "I hope you can come to the meeting tomorrow. How does it look to you?",
+        "answers": [
+          "Claro, haré lo posible por llegar a tiempo.",
+          "Creo que sí puedo, pero te confirmo en la noche."
+        ],
+        "focus": "subjunctive after esperar que"
+      }
+    ]
+  }
+}
